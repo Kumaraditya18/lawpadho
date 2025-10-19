@@ -1,0 +1,54 @@
+lawpadhao-backend/
+│
+├── server.js                     # Entry point (connects DB, starts server)
+├── package.json                  # Dependencies & scripts
+├── .env.example                  # Environment variable template
+├── README.md                     # Project documentation
+│
+├── config/
+│   └── db.js                     # Mongoose connection setup
+│
+├── models/                       # MongoDB schemas
+│   ├── User.js
+│   ├── Course.js
+│   ├── Job.js
+│   ├── Paper.js
+│   ├── Counselling.js
+│   ├── ThesisService.js
+│   ├── GroupSession.js
+│   └── Payment.js
+│
+├── controllers/                  # Business logic for each route
+│   ├── authController.js
+│   ├── userController.js
+│   ├── courseController.js
+│   ├── jobController.js
+│   ├── paperController.js
+│   ├── counsellingController.js
+│   ├── thesisController.js
+│   ├── groupSessionController.js
+│   └── paymentController.js
+│
+├── routes/                       # API endpoints
+│   ├── auth.js
+│   ├── users.js
+│   ├── courses.js
+│   ├── jobs.js
+│   ├── papers.js
+│   ├── counselling.js
+│   ├── thesis.js
+│   ├── groupSessions.js
+│   └── payments.js
+│
+├── middlewares/                  # Middleware functions
+│   ├── auth.js                   # JWT authentication
+│   └── errorHandler.js           # Global error handler
+│
+├── utils/                        # Helper utilities
+│   ├── generateToken.js          # JWT token generator
+│   └── fileUpload.js             # Multer configuration for uploads
+│
+├── uploads/                      # Folder for storing uploaded files
+│
+└── scripts/                      # Optional scripts
+    └── seed.js                   # Seed admin/user data for testing
